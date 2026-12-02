@@ -62,7 +62,8 @@ From what we read to what it became.
 
 | Theme | Project | Venue | Links |
 | --- | --- | --- | --- |
-| Damage assessment | [CrossViewGate](https://github.com/Rayford-AI/CrossViewGate) | GeoSearch ’26 | [Demo](https://rayford295.github.io/CrossViewGate/) · [Paper](https://dl.acm.org/doi/10.1145/3849732.3857333) |
+| Damage assessment | [PrepStreet](https://github.com/Rayford-AI/PrepStreet) | arXiv 2026 | [Demo](https://rayford295.github.io/PrepStreet/) · [Paper](https://arxiv.org/abs/2612.00626) |
+| | [CrossViewGate](https://github.com/Rayford-AI/CrossViewGate) | GeoSearch ’26 | [Demo](https://rayford295.github.io/CrossViewGate/) · [Paper](https://dl.acm.org/doi/10.1145/3849732.3857333) |
 | | [DamageArbiter](https://github.com/Rayford-AI/DamageArbiter) | arXiv 2026 | [Paper](https://arxiv.org/abs/2603.14837) |
 | | [Bi-Temporal-StreetView](https://github.com/Rayford-AI/Bi-Temporal-StreetView) | CEUS 2025 | [Paper](https://doi.org/10.1016/j.compenvurbsys.2025.102335) |
 | | [DisasterVLP](https://github.com/Rayford-AI/DisasterVLP) | ICC 2025 · Best Student Paper | [Paper](https://doi.org/10.5194/ica-abs-10-310-2025) |
