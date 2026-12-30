@@ -67,7 +67,6 @@ From what we read to what it became.
 | | [DamageArbiter](https://github.com/Rayford-AI/DamageArbiter) | arXiv 2026 | [Paper](https://arxiv.org/abs/2603.14837) |
 | | [Bi-Temporal-StreetView](https://github.com/Rayford-AI/Bi-Temporal-StreetView) | CEUS 2025 | [Paper](https://doi.org/10.1016/j.compenvurbsys.2025.102335) |
 | | [DisasterVLP](https://github.com/Rayford-AI/DisasterVLP) | ICC 2025 · Best Student Paper | [Paper](https://doi.org/10.5194/ica-abs-10-310-2025) |
-| | [debris-estimate](https://github.com/Rayford-AI/debris-estimate) | In progress | |
 | Generative AI | [Sat2Street-DisasterGen](https://github.com/Rayford-AI/Sat2Street-DisasterGen) | IGARSS 2026 | [Paper](https://doi.org/10.1109/IGARSS60577.2026.11730816) |
 | | [GenAI4Dresilience](https://github.com/Rayford-AI/GenAI4Dresilience) | CRC Press chapter | [Demo](https://rayford295.github.io/GenAI4Dresilience/) |
 | | [PrepStreet](https://github.com/Rayford-AI/PrepStreet) | arXiv 2026 | [Demo](https://rayford295.github.io/PrepStreet/) · [Paper](https://arxiv.org/abs/2612.00626) |
